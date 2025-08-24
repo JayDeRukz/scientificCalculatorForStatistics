@@ -1,0 +1,17 @@
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\bin\Release\net8.0-windows\Scientific_calculator.exe
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\bin\Release\net8.0-windows\Scientific_calculator.deps.json
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\bin\Release\net8.0-windows\Scientific_calculator.runtimeconfig.json
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\bin\Release\net8.0-windows\Scientific_calculator.dll
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\bin\Release\net8.0-windows\Scientific_calculator.pdb
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\obj\Release\net8.0-windows\Scientific_calculator.Front.resources
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\obj\Release\net8.0-windows\Scientific_calculator.Properties.Resources.resources
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\obj\Release\net8.0-windows\Scientific_calculator.csproj.GenerateResource.cache
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\obj\Release\net8.0-windows\Scientific_calculator.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\obj\Release\net8.0-windows\Scientific_calculator.AssemblyInfoInputs.cache
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\obj\Release\net8.0-windows\Scientific_calculator.AssemblyInfo.cs
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\obj\Release\net8.0-windows\Scientific_calculator.csproj.CoreCompileInputs.cache
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\obj\Release\net8.0-windows\Scientific_calculator.dll
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\obj\Release\net8.0-windows\refint\Scientific_calculator.dll
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\obj\Release\net8.0-windows\Scientific_calculator.pdb
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\obj\Release\net8.0-windows\Scientific_calculator.genruntimeconfig.cache
+D:\Projects\V.Studio\Scientefic Calculator\Test01\Scientific_calculator\obj\Release\net8.0-windows\ref\Scientific_calculator.dll

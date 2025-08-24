@@ -1,0 +1,5 @@
+D:\Projects\V.Studio\Scientefic Calculator\Test01\product\Scientific_calculator.exe
+D:\Projects\V.Studio\Scientefic Calculator\Test01\product\Scientific_calculator.dll
+D:\Projects\V.Studio\Scientefic Calculator\Test01\product\Scientific_calculator.deps.json
+D:\Projects\V.Studio\Scientefic Calculator\Test01\product\Scientific_calculator.runtimeconfig.json
+D:\Projects\V.Studio\Scientefic Calculator\Test01\product\Scientific_calculator.pdb
